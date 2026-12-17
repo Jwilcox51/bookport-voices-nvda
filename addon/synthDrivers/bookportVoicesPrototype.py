@@ -9,7 +9,7 @@ except Exception:
 
 class SynthDriver(SynthDriver):
     name = "bookportVoicesPrototype"
-    description = ""BookPort Voices (Prototype)""
+    description = "BookPort Voices (Prototype)"
     supportedSettings = ()
     @classmethod
     def check(cls):
