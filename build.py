@@ -5,7 +5,7 @@ import zipfile
 
 ROOT = pathlib.Path(__file__).parent
 SOURCE = ROOT / "addon"
-OUTPUT = ROOT / "dist" / "bookportVoicesPrototype-0.1.0.nvda-addon"
+OUTPUT = ROOT / "dist" / "bookportVoicesPrototype-0.1.1.nvda-addon"
 
 
 def main():
