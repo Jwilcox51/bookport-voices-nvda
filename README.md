@@ -1,0 +1,36 @@
+# BookPort Voices (Prototype) for NVDA
+
+By Johnathon Wilcox.
+
+A first prototype NVDA add-on bundling the Samantha (`sam0.mp3`) and Tom
+(`tom0.mp3`) BookPort Plus voice samples.
+
+## Commands
+
+- **NVDA+Alt+S** — play the Samantha sample
+- **NVDA+Alt+T** — play the Tom sample
+- **NVDA+Alt+X** — stop the sample
+
+## Status
+
+This is a sample player, not a text-to-speech synthesizer yet. The MP3 files
+are recordings, not a speech engine or voice data, so they cannot speak
+arbitrary NVDA text. A real synthesizer needs a lawful engine providing the
+Samantha and Tom voices (the BookPort Plus uses Nuance Vocalizer voices),
+followed by an NVDA synth driver, Windows/NVDA testing, and then an iOS
+companion app as far as Apple's platform allows.
+
+Related discussion: https://github.com/ZirekHQ/dengjen-nvda/issues/421
+
+## Building
+
+Run `python build.py`. The package is written to
+`dist/bookportVoicesPrototype-0.1.0.nvda-addon`.
+
+## Licence
+
+The add-on code in this repository is licensed under the GNU General Public
+License version 2. The bundled Samantha/Tom MP3 recordings are **not**
+covered by that licence; rights in those recordings remain with their
+respective owners, and redistribution permission should be confirmed before
+any public store listing.
