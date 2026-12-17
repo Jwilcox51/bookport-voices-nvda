@@ -1,6 +1,6 @@
 # BookPort Voices (Prototype)
 
-Version 0.1.0, by Johnathon Wilcox.
+Version 0.1.1, by Johnathon Wilcox.
 
 This prototype NVDA add-on bundles the two BookPort Plus voice samples
 Johnathon supplied:
@@ -42,3 +42,9 @@ commands, and audio path.
 - Tom: https://aphassets.blob.core.windows.net/aphtech/bt_image/tom0.mp3
 
 Related discussion: https://github.com/ZirekHQ/dengjen-nvda/issues/421
+
+## Credits
+
+Built with Muse from Meta (Angie), working with Johnathon Wilcox.
+GitHub collaboration has been requested; GitHub Copilot had not been used
+to build this add-on as of this version.
